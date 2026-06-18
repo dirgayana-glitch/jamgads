@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jam Tangan Retro Vintage Stainless Steel - Tokoasik Official</title>
+<meta name="description" content="Jam tangan retro vintage rantai stainless steel. Desain klasik unisex. Garansi 30 hari, bayar di tempat (COD), pengiriman ke seluruh Indonesia.">
+<style>
+  :root {
+    --primary: #1a1a1a;
+    --accent: #b8893a;
+    --accent-dark: #9a7330;
+    --bg: #faf7f2;
+    --text: #2c2c2c;
+    --muted: #666;
+    --border: #e5ddd0;
+    --success: #2d6a4f;
+    --soft: #fff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+    font-size: 16px;
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  .container { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+  /* Top bar */
+  .topbar {
+    background: var(--primary);
+    color: #f3e9d2;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 13px;
+    letter-spacing: 0.3px;
+  }
+  .topbar strong { color: var(--accent); }
+
+  /* Header */
+  .siteheader {
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+    padding: 14px 0;
+  }
+  .siteheader .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .logo {
+    font-weight: 700;
+    color: var(--primary);
+    font-size: 18px;
+    letter-spacing: 1px;
+  }
+  .logo span { color: var(--accent); }
+  .header-cta {
+    background: var(--accent);
+    color: #fff;
+    padding: 9px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 50px 0 60px;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+  }
+  .hero-img-wrap {
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  }
+  .hero-img-wrap img { width: 100%; }
+  .hero h1 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+    color: var(--primary);
+  }
+  .hero .lead-text {
+    font-size: 17px;
+    color: var(--muted);
+    margin-bottom: 22px;
+  }
+  .trust-list { list-style: none; margin-bottom: 24px; }
+  .trust-list li {
+    padding: 6px 0;
+    font-size: 15px;
+    color: var(--text);
+    padding-left: 26px;
+    position: relative;
+  }
+  .trust-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 6px;
+    color: var(--success);
+    font-weight: 700;
+  }
+  .price-box {
+    background: #fff;
+    border: 1px solid var(--border);
+    padding: 18px 22px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: inline-block;
+  }
+  .price-old {
+    color: var(--muted);
+    text-decoration: line-through;
+    font-size: 15px;
+  }
+  .price-new {
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--primary);
+    margin: 4px 0;
+  }
+  .price-note { font-size: 13px; color: var(--muted); }
+
+  .btn-cta {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    padding: 16px 36px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 17px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    text-align: center;
+  }
+  .btn-cta:hover { background: var(--accent-dark); }
+  .btn-cta:active { transform: scale(0.98); }
+  .btn-secondary {
+    color: var(--muted);
+    font-size: 14px;
+    margin-left: 12px;
+    text-decoration: none;
+  }
+
+  /* Sections */
+  section { padding: 56px 0; }
+  section.alt { background: #fff; }
+  section h2 {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 12px;
+    color: var(--primary);
+  }
+  section .lead {
+    text-align: center;
+    color: var(--muted);
+    max-width: 640px;
+    margin: 0 auto 40px;
+    font-size: 16px;
+  }
+
+  /* Gallery - vertical stacked */
+  .gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+  .gallery-item {
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--soft);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  }
+  .gallery-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .gallery-caption {
+    padding: 14px 18px;
+    background: #fff;
+    border-top: 1px solid var(--border);
+    font-size: 14px;
+    color: var(--muted);
+    text-align: center;
+  }
+  .gallery-caption strong { color: var(--primary); }
+
+  /* Features */
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+  }
+  .feature {
+    background: var(--bg);
+    padding: 24px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .feature .icon {
+    width: 44px; height: 44px;
+    background: var(--accent);
+    color: #fff;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; font-weight: 700;
+    margin-bottom: 14px;
+  }
+  .feature h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+    color: var(--primary);
+  }
+  .feature p { font-size: 15px; color: var(--muted); }
+
+  /* Two column with image */
+  .twocol {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    align-items: center;
+  }
+  .twocol img { border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+  .twocol h3 { font-size: 22px; margin-bottom: 14px; color: var(--primary); }
+  .twocol p { color: var(--muted); margin-bottom: 12px; }
+
+  /* Comparison */
+  .compare {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .compare table { width: 100%; border-collapse: collapse; }
+  .compare th, .compare td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+    font-size: 15px;
+  }
+  .compare th { background: var(--primary); color: #fff; font-weight: 600; }
+  .compare td:first-child { text-align: left; font-weight: 500; }
+  .compare .yes { color: var(--success); font-weight: 700; }
+  .compare .no { color: #c0392b; font-weight: 700; }
+  .compare tr:last-child td { border-bottom: none; }
+
+  /* Specs */
+  .specs {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  .specs table { width: 100%; border-collapse: collapse; }
+  .specs td {
+    padding: 14px 18px;
+    border-bottom: 1px solid var(--border);
+    font-size: 15px;
+  }
+  .specs tr:last-child td { border-bottom: none; }
+  .specs td:first-child { font-weight: 600; color: var(--primary); width: 45%; background: var(--bg); }
+
+  /* Bonus */
+  .bonus-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+  }
+  .bonus-item {
+    background: #fff;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    text-align: center;
+  }
+  .bonus-item .icon {
+    font-size: 34px; margin-bottom: 10px;
+  }
+  .bonus-item h4 { color: var(--primary); margin-bottom: 6px; font-size: 16px; }
+  .bonus-item p { color: var(--muted); font-size: 14px; }
+
+  /* Reviews */
+  .reviews {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .review {
+    background: var(--bg);
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .stars { color: #e8a317; margin-bottom: 8px; font-size: 14px; }
+  .review p { font-size: 15px; color: var(--text); margin-bottom: 10px; }
+  .review .meta { font-size: 13px; color: var(--muted); }
+
+  /* Guarantee */
+  .guarantee {
+    text-align: center;
+    background: linear-gradient(135deg, #fff 0%, #faf7f2 100%);
+    padding: 40px 24px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .guarantee .badge {
+    display: inline-block;
+    background: var(--success);
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    letter-spacing: 0.5px;
+  }
+  .guarantee h2 { margin-bottom: 14px; }
+  .guarantee p { color: var(--muted); }
+
+  /* FAQ */
+  .faq-item {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-bottom: 12px;
+    overflow: hidden;
+  }
+  .faq-item summary {
+    padding: 16px 20px;
+    font-weight: 600;
+    cursor: pointer;
+    color: var(--primary);
+    list-style: none;
+    position: relative;
+    padding-right: 50px;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after {
+    content: "+";
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 22px;
+    color: var(--accent);
+  }
+  .faq-item[open] summary::after { content: "−"; }
+  .faq-item p { padding: 0 20px 18px; color: var(--muted); font-size: 15px; }
+
+  /* Order form */
+  .order-section {
+    background: linear-gradient(180deg, var(--bg) 0%, #fff 100%);
+  }
+  .order-form {
+    background: #fff;
+    padding: 32px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    max-width: 580px;
+    margin: 0 auto;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+  }
+  .form-row { margin-bottom: 16px; }
+  .form-row label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--primary);
+  }
+  .form-row input, .form-row select, .form-row textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+    background: var(--bg);
+  }
+  .form-row textarea { resize: vertical; min-height: 80px; }
+  .form-row input:focus, .form-row select:focus, .form-row textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+    background: #fff;
+  }
+  .form-note {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 16px;
+    text-align: center;
+  }
+  .form-note a { color: var(--accent); }
+
+  /* Footer */
+  footer {
+    background: var(--primary);
+    color: #ccc;
+    padding: 44px 0 20px;
+    font-size: 14px;
+  }
+  footer h4 { color: #fff; margin-bottom: 12px; font-size: 15px; }
+  footer a { color: #ccc; text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 28px;
+    margin-bottom: 28px;
+  }
+  .footer-grid ul { list-style: none; }
+  .footer-grid li { margin-bottom: 6px; }
+  .footer-bottom {
+    border-top: 1px solid #333;
+    padding-top: 18px;
+    text-align: center;
+    color: #888;
+    font-size: 13px;
+  }
+
+  /* Sticky mobile CTA */
+  .sticky-cta {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background: #fff;
+    border-top: 1px solid var(--border);
+    padding: 10px 16px;
+    box-shadow: 0 -4px 14px rgba(0,0,0,0.08);
+    z-index: 100;
+    display: none;
+  }
+  .sticky-cta a {
+    display: block;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    padding: 14px;
+    border-radius: 8px;
+    font-weight: 600;
+  }
+
+  @media (max-width: 768px) {
+    .hero-grid, .twocol { grid-template-columns: 1fr; gap: 24px; }
+    .hero h1 { font-size: 26px; }
+    .hero { padding: 30px 0 40px; }
+    section { padding: 40px 0; }
+    section h2 { font-size: 22px; }
+    .price-new { font-size: 26px; }
+    .sticky-cta { display: block; }
+    body { padding-bottom: 80px; }
+    .header-cta { display: none; }
+    .compare th, .compare td { padding: 10px 6px; font-size: 13px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    Toko Resmi <strong>Tokoasik</strong> &middot; Garansi 30 Hari &middot; COD Tersedia &middot; Pengiriman ke Seluruh Indonesia
+  </div>
+</div>
+
+<header class="siteheader">
+  <div class="container">
+    <div class="logo">TOKO<span>ASIK</span></div>
+    <a href="#order" class="header-cta">Pesan Sekarang</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-img-wrap">
+        <img src="https://brdsg.com/img/800/bsob0d3ebsof0p8gk4_2/LR1C6fpBgF4tLwdLR1ME76dZhvUuLAQbSC6Llviqj5ow.jpg" alt="Jam tangan retro vintage rantai stainless steel">
+      </div>
+      <div>
+        <h1>Jam Tangan Retro Vintage Rantai Stainless Steel</h1>
+        <p class="lead-text">Desain klasik elegan dengan rantai stainless steel. Cocok untuk pemakaian harian, kantor, kuliah, atau sebagai hadiah istimewa.</p>
+        <ul class="trust-list">
+          <li>Material stainless steel — tahan karat pada pemakaian normal</li>
+          <li>Mesin Quartz dengan baterai tahan 12–24 bulan</li>
+          <li>Desain unisex, panjang rantai dapat disesuaikan</li>
+          <li>Garansi 30 hari untuk cacat produksi</li>
+        </ul>
+        <div class="price-box">
+          <div class="price-old">Harga normal Rp 189.000</div>
+          <div class="price-new">Rp 135.000</div>
+          <div class="price-note">Sudah termasuk kotak kemasan & buku panduan</div>
+        </div>
+        <div>
+          <a href="#order" class="btn-cta">Pesan Sekarang &rarr;</a>
+          <a href="#detail" class="btn-secondary">Lihat detail produk</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="alt" id="detail">
+  <div class="container">
+    <h2>Lihat Detail Produknya</h2>
+    <p class="lead">Foto produk asli dari stok kami. Geser ke bawah untuk melihat jam tangan dari berbagai sudut.</p>
+    <div class="gallery">
+      <div class="gallery-item">
+        <img src="https://brdsg.com/img/800/bsob0d3ebsof0p8gk4_2/LR1C6fpBgF4tLwdLR1ME76dZhvUuLAQbSC6Llviqj5ow.jpg" alt="Jam tangan retro vintage tampilan utama">
+        <div class="gallery-caption"><strong>1.</strong> Tampilan utama produk</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://brdsg.com/img/800/bsob0d3ebsof0p8gk4_2/LR1LIpCnhr2NCZfLR1MQSs2JnVaOHqQDmccyQtkm4WkQ.jpg" alt="Jam tangan saat dipakai">
+        <div class="gallery-caption"><strong>2.</strong> Tampilan saat dipakai di pergelangan</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://brdsg.com/img/800/bsob0d3ebsof0p8gk4_2/LR1LPUjof8OKiJXLR1MvvBzXzLJhhBT3S6Ni3EtJTdig.jpg" alt="Jam tangan vintage tampak depan">
+        <div class="gallery-caption"><strong>3.</strong> Tampak depan dial</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://brdsg.com/img/800/bsob0d3ebsof0p8gk4_2/LRN1VJTK2QUnHh8LR1MymczhkRckaSwaenysyrDO8BA.jpg" alt="Jam tangan tampak samping">
+        <div class="gallery-caption"><strong>4.</strong> Tampak samping</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://brdsg.com/img/800/bsob0d3ebsof0p8gk4_2/LRNNlTQm2hzpiyFLR1Mu7RV7R7thyMSsqf8TxW2KBjA.jpg" alt="Kotak kemasan jam tangan">
+        <div class="gallery-caption"><strong>5.</strong> Kotak kemasan</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://brdsg.com/img/800/bsob0d3ebsof0p8gk4_2/LRp1dHOz7FAhLTRLR1Mr1jbfzyYzPPTHu4Iq0ZLkl1wA.jpg" alt="Kemasan lengkap jam tangan retro vintage">
+        <div class="gallery-caption"><strong>6.</strong> Kelengkapan paket</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section>
+  <div class="container">
+    <h2>Mengapa Memilih Jam Ini?</h2>
+    <p class="lead">Spesifikasi dan keunggulan utama yang perlu Anda ketahui.</p>
+    <div class="features">
+      <div class="feature">
+        <div class="icon">1</div>
+        <h3>Desain Klasik Retro</h3>
+        <p>Tampilan vintage dengan dial bulat dan rantai stainless steel klasik. Cocok untuk gaya formal maupun kasual.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">2</div>
+        <h3>Mesin Quartz</h3>
+        <p>Menggunakan mesin Quartz dengan baterai SR626SW. Estimasi masa pakai baterai 12–24 bulan tergantung pemakaian.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">3</div>
+        <h3>Material Stainless Steel</h3>
+        <p>Rantai dan casing dari stainless steel yang tahan karat pada pemakaian harian normal dan tidak mudah memudar.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">4</div>
+        <h3>Tahan Percikan Air</h3>
+        <p>Aman dari percikan air seperti cuci tangan atau kehujanan ringan. Tidak untuk berenang, mandi, atau menyelam.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">5</div>
+        <h3>Desain Unisex</h3>
+        <p>Diameter dial ±32mm. Cocok untuk pria maupun wanita. Panjang rantai dapat disesuaikan dengan pergelangan tangan.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">6</div>
+        <h3>Garansi 30 Hari</h3>
+        <p>Jika produk diterima dalam kondisi cacat produksi, kami ganti baru atau kembalikan dana sesuai syarat & ketentuan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TWO COLUMN STORY -->
+<section class="alt">
+  <div class="container">
+    <div class="twocol">
+      <img src="https://brdsg.com/img/800/bsob0d3ebsof0p8gk4_2/LR1LIpCnhr2NCZfLR1MQSs2JnVaOHqQDmccyQtkm4WkQ.jpg" alt="Jam tangan retro untuk pemakaian harian">
+      <div>
+        <h3>Tampilan Elegan untuk Pemakaian Harian</h3>
+        <p>Desain retro vintage dengan rantai stainless steel memberi kesan rapi dan dewasa. Cocok dipakai untuk kerja, kuliah, acara semi-formal, hingga jalan-jalan santai.</p>
+        <p>Warna dial yang netral mudah dipadukan dengan berbagai gaya pakaian — dari kemeja kantor hingga kaos kasual.</p>
+        <a href="#order" class="btn-cta" style="margin-top: 12px;">Pesan Sekarang</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO IS THIS FOR -->
+<section>
+  <div class="container">
+    <h2>Cocok untuk Siapa?</h2>
+    <p class="lead">Jam tangan ini dirancang untuk berbagai kebutuhan pemakaian harian.</p>
+    <div class="features">
+      <div class="feature">
+        <div class="icon">✓</div>
+        <h3>Pekerja Kantoran</h3>
+        <p>Tampilan klasik dan rapi yang pas untuk seragam kerja atau pakaian semi-formal.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">✓</div>
+        <h3>Mahasiswa & Pelajar</h3>
+        <p>Desain ringan dan unisex yang nyaman dipakai sepanjang hari di kampus atau sekolah.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">✓</div>
+        <h3>Hadiah untuk Orang Tersayang</h3>
+        <p>Dilengkapi kotak kemasan yang rapi, cocok diberikan sebagai hadiah ulang tahun atau anniversary.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON (honest, not bashing competitors) -->
+<section class="alt">
+  <div class="container">
+    <h2>Apa yang Anda Dapatkan?</h2>
+    <p class="lead">Rincian fitur dan layanan yang termasuk dalam pembelian Anda.</p>
+    <div class="compare">
+      <table>
+        <tr>
+          <th>Termasuk dalam Paket</th>
+          <th>Detail</th>
+        </tr>
+        <tr><td>1 unit jam tangan</td><td class="yes">✓</td></tr>
+        <tr><td>Kotak kemasan</td><td class="yes">✓</td></tr>
+        <tr><td>Buku panduan singkat</td><td class="yes">✓</td></tr>
+        <tr><td>Garansi 30 hari (cacat produksi)</td><td class="yes">✓</td></tr>
+        <tr><td>Opsi bayar di tempat (COD)</td><td class="yes">✓</td></tr>
+        <tr><td>Customer service via WhatsApp</td><td class="yes">✓</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- SPECS -->
+<section>
+  <div class="container">
+    <h2>Spesifikasi Lengkap</h2>
+    <p class="lead">Informasi teknis produk.</p>
+    <div class="specs">
+      <table>
+        <tr><td>Tipe</td><td>Jam tangan analog</td></tr>
+        <tr><td>Gender</td><td>Unisex</td></tr>
+        <tr><td>Mesin</td><td>Quartz (baterai SR626SW)</td></tr>
+        <tr><td>Material Casing & Rantai</td><td>Stainless steel</td></tr>
+        <tr><td>Diameter Dial</td><td>±32 mm</td></tr>
+        <tr><td>Ketahanan Air</td><td>Tahan percikan air (bukan untuk berenang)</td></tr>
+        <tr><td>Masa Pakai Baterai</td><td>12–24 bulan (tergantung pemakaian)</td></tr>
+        <tr><td>Isi Paket</td><td>1 jam tangan, kotak kemasan, buku panduan</td></tr>
+        <tr><td>Garansi</td><td>30 hari untuk cacat produksi</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- BONUS -->
+<section class="alt">
+  <div class="container">
+    <h2>Termasuk dalam Pembelian</h2>
+    <p class="lead">Setiap pesanan sudah dilengkapi dengan kelengkapan berikut, tanpa biaya tambahan.</p>
+    <div class="bonus-grid">
+      <div class="bonus-item">
+        <div class="icon">📦</div>
+        <h4>Kotak Kemasan</h4>
+        <p>Dikirim dalam kotak kemasan yang rapi dan aman.</p>
+      </div>
+      <div class="bonus-item">
+        <div class="icon">📖</div>
+        <h4>Buku Panduan</h4>
+        <p>Petunjuk penggunaan dan perawatan jam tangan.</p>
+      </div>
+      <div class="bonus-item">
+        <div class="icon">🛡️</div>
+        <h4>Garansi 30 Hari</h4>
+        <p>Untuk klaim cacat produksi sesuai syarat & ketentuan.</p>
+      </div>
+      <div class="bonus-item">
+        <div class="icon">💬</div>
+        <h4>Dukungan CS</h4>
+        <p>Bantuan via WhatsApp pada jam operasional kami.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section>
+  <div class="container">
+    <h2>Ulasan Pembeli</h2>
+    <p class="lead">Beberapa masukan dari pelanggan kami. Pengalaman dapat berbeda-beda untuk setiap orang.</p>
+    <div class="reviews">
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>"Bahan rantainya terasa kokoh, desain klasiknya pas untuk pemakaian kantor."</p>
+        <div class="meta">Pembeli terverifikasi</div>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p>"Sesuai deskripsi, kemasan rapi. Saya beli untuk hadiah dan penerimanya suka."</p>
+        <div class="meta">Pembeli terverifikasi</div>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★☆</div>
+        <p>"Rantai perlu dipotong sedikit karena pergelangan tangan saya kecil, tapi mudah diatur."</p>
+        <div class="meta">Pembeli terverifikasi</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHIPPING PROOF -->
+<section class="alt">
+  <div class="container">
+    <div class="twocol">
+      <div>
+        <h3>Pengiriman ke Seluruh Indonesia</h3>
+        <p>Kami bekerja sama dengan kurir mitra (JNE, J&T, SiCepat, dan kurir COD lainnya). Pesanan diproses pada hari kerja dan nomor resi akan dikirimkan melalui WhatsApp setelah paket berangkat.</p>
+        <p>Estimasi pengiriman 2–5 hari kerja, tergantung lokasi dan kurir yang digunakan.</p>
+        <a href="#order" class="btn-cta" style="margin-top: 12px;">Pesan Sekarang</a>
+      </div>
+      <img src="https://brdsg.com/img/800/bsob0d3ebsof0p8gk4_2/CPQDvQGUz5wIfloCPQoB82Z8XfFMsGQwGCCFFfatgjVA.jpg" alt="Proses pengiriman paket">
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<section>
+  <div class="container">
+    <div class="guarantee">
+      <div class="badge">GARANSI 30 HARI</div>
+      <h2>Belanja dengan Tenang</h2>
+      <p>Jika produk yang Anda terima rusak akibat cacat produksi, salah kirim, atau tidak sesuai deskripsi, hubungi kami dalam <strong>3×24 jam setelah barang diterima</strong>. Kami akan mengganti produk atau mengembalikan dana sesuai ketentuan yang tercantum di <a href="refund.html">Kebijakan Pengembalian</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="alt">
+  <div class="container">
+    <h2>Pertanyaan yang Sering Ditanyakan</h2>
+    <p class="lead">Jawaban atas pertanyaan paling umum dari calon pembeli.</p>
+
+    <details class="faq-item">
+      <summary>Apakah tersedia bayar di tempat (COD)?</summary>
+      <p>Ya, COD tersedia untuk sebagian besar wilayah di Indonesia yang dijangkau kurir mitra kami. Ketersediaan akan dikonfirmasi setelah Anda mengisi formulir pesanan.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Berapa lama pengiriman?</summary>
+      <p>Estimasi pengiriman 2–5 hari kerja, tergantung lokasi dan kurir. Anda akan menerima nomor resi via WhatsApp setelah paket dikirim.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Apakah jam ini bisa dipakai berenang?</summary>
+      <p>Tidak. Jam ini hanya tahan terhadap percikan air ringan seperti cuci tangan atau kehujanan singkat. Tidak disarankan untuk berenang, mandi, atau menyelam.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Bagaimana jika baterai habis?</summary>
+      <p>Anda dapat mengganti baterai jenis SR626SW di tukang servis jam terdekat. Estimasi masa pakai baterai 12–24 bulan tergantung pemakaian.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Apakah ukuran rantai bisa disesuaikan?</summary>
+      <p>Ya, rantai dapat disesuaikan dengan ukuran pergelangan tangan. Penyesuaian dapat dilakukan di tukang servis jam terdekat.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Bagaimana cara klaim garansi?</summary>
+      <p>Hubungi customer service kami via WhatsApp dengan menyertakan foto/video produk dan nomor pesanan dalam 3×24 jam setelah barang diterima. Tim kami akan memproses klaim sesuai kebijakan garansi.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Bagaimana jika saya ingin membatalkan pesanan COD?</summary>
+      <p>Kami mohon Anda memastikan kesediaan menerima paket sebelum memesan. Pembatalan COD setelah paket dikirim dapat mempengaruhi pesanan berikutnya. Jika ada perubahan, segera hubungi CS kami.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ORDER FORM -->
+<section class="order-section" id="order">
+  <div class="container">
+    <h2>Formulir Pemesanan</h2>
+    <p class="lead">Isi data berikut. Tim kami akan menghubungi Anda via WhatsApp untuk konfirmasi pesanan sebelum dikirim.</p>
+    <div class="order-form">
+      <!-- OrderOnline Embed Code - v8.0.2 -->
+      <div class="ooef">
+        <form class="orderonline-embed-form" data-username="chekoutsekarang" data-product-slug="jamtangan2" data-product-id="6a1bbb5631e1bcd9c302c632" id="oo-embed-form-jamtangan2-6115" data-origin="orderonline">
+          <div class="ooef-loader">
+            <style>.ooef-loader{visibility: hidden;opacity: 0;position: absolute;left: 0;right: 0;top: 0;bottom: 0;display: flex;justify-content: center;align-items: center;flex-direction: column;animation: ooLoadingIn 10s ease;-webkit-animation: ooLoadingIn 10s ease;animation-fill-mode: forwards;overflow: hidden}@keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}@-webkit-keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}.ooef-loader>div,.ooef-loader>div:after{border-radius: 50%;width: 2.5rem;height: 2.5rem}.ooef-loader>div{font-size: 10px;position: relative;text-indent: -9999em;border: .25rem solid #f5f5f5;border-left: .25rem solid #55c4cf;-webkit-transform: translateZ(0);-ms-transform: translateZ(0);transform: translateZ(0);-webkit-animation: ooLoading 1.1s infinite linear;animation: ooLoading 1.1s infinite linear}.ooef-loader.error>div{border-left: .25rem solid #ff4500;animation-duration: 5s}@-webkit-keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}@keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}</style>
+            <div aria-live="polite" role="status"><div>Loading...</div></div>
+          </div>
+        </form>
+      </div>
+      <script>
+        if (typeof xLogError != 'function') {
+          var xLogError = function (error) {
+            var req = new XMLHttpRequest();
+            var payload = JSON.stringify({ url: document.location.href, line: error.line, stack: error.stack });
+            var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error';
+            req.open('POST', 'https://api.orderonline.id/log', true);
+            req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+            req.send(params);
+          };
+        }
+        try {
+          if (typeof xEmbedScript != 'function') {
+            var xEmbedScript = function () {
+              !function(w, d, e, v, id, t, s) {
+                if (d.getElementById(id)) return;
+                t = d.createElement(e); t.async = !0; t.src = v; t.id = id;
+                s = d.getElementsByTagName(e)[0];
+                s.parentNode.insertBefore(t, s);
+              }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.2', 'oo-embed-js');
+            };
+          }
+          if (typeof xEmbedInit != 'function') {
+            var xEmbedInit = function (w, n) {
+              if (w.ooe) return;
+              n = w.ooe = function() { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) };
+              if (!w._ooe) w._ooe = n;
+              n.push = n; n.loaded = !0; n.version = '8.0.2'; n.queue = [];
+            };
+          }
+          xEmbedInit(window);
+          ooe('setup', 'redirect', 'https://chekoutsekarang.orderonline.id');
+          ooe('init', '6a191c42f9c9ed111706aecc', '6a1bbb5631e1bcd9c302c632', '6a1bbc05a9d2a31f63084539', 'oo-embed-form-jamtangan2-6115', {"mode":"page","action":"Klik untuk pemesanan","title":"Form Pemesanan","triggerPixel":false,"triggerGtm":false});
+          if (!window.jQuery) {
+            !function(w, d, e, v, id, t, s) {
+              if (d.getElementById(id)) return;
+              t = d.createElement(e); t.async = !0; t.src = v; t.id = id;
+              t.addEventListener('load', xEmbedScript);
+              s = d.getElementsByTagName(e)[0];
+              s.parentNode.insertBefore(t, s);
+            }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery');
+          } else {
+            xEmbedScript();
+          }
+        } catch (e) { xLogError(e); throw e; }
+      </script>
+      <!-- End OrderOnline Embed Code -->
+      <p class="form-note" style="margin-top: 18px;">Dengan mengirim formulir, Anda menyetujui <a href="privacy.html">Kebijakan Privasi</a> dan <a href="terms.html">Syarat &amp; Ketentuan</a> kami. Data Anda hanya digunakan untuk memproses pesanan.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Tentang Tokoasik</h4>
+        <p style="color: #aaa; font-size: 14px;">Toko online produk fesyen dan aksesori. Melayani pengiriman ke seluruh Indonesia dengan dukungan customer service yang responsif.</p>
+      </div>
+      <div>
+        <h4>Kontak Kami</h4>
+        <ul>
+          <li>WhatsApp CS: <strong>0882-0174-85438</strong></li>
+          <li>Email: cs@tokoasik.example</li>
+          <li>Jam Operasional: 09.00 – 21.00 WIB</li>
+          <li>Alamat: Ruko Graha Permata,<br>Jl. Ahmad Yani No.12B, Kalijaga,<br>Kec. Harjamukti, Kota Cirebon,<br>Jawa Barat 45143</li>
+        </ul>
+      </div>
+      <div id="kebijakan">
+        <h4>Kebijakan & Bantuan</h4>
+        <ul>
+          <li><a href="privacy.html">Kebijakan Privasi</a></li>
+          <li><a href="terms.html">Syarat & Ketentuan</a></li>
+          <li><a href="refund.html">Kebijakan Pengembalian</a></li>
+          <li><a href="shipping.html">Kebijakan Pengiriman</a></li>
+          <li><a href="#order">Cara Pemesanan</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Tokoasik. Seluruh hak cipta dilindungi.
+    </div>
+  </div>
+</footer>
+
+<!-- Sticky mobile CTA -->
+<div class="sticky-cta">
+  <a href="#order">Pesan Sekarang – Rp 135.000</a>
+</div>
+
+</body>
+</html>
